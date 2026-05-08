@@ -4,9 +4,23 @@ Simulador interactivo de opciones financieras usando simulación Monte Carlo y m
 
 ## Demo
 
-Dashboard web interactivo construido con Streamlit y Plotly.
+### Dashboard Interactivo
+![Dashboard Streamlit](results/dashboard_streamlit.png)
 
+### Análisis Completo
 ![Dashboard](results/dashboard_googl.png)
+
+### Trayectorias de Precio Simuladas
+![Trayectorias](results/price_paths.png)
+
+### Distribución de Ganancias — CALL
+![Distribución CALL](results/payoff_distribution.png)
+
+### Distribución de Ganancias — PUT
+![Distribución PUT](results/payoff_distribution_put.png)
+
+### Precio de Opción vs Volatilidad
+![Volatilidad](results/volatility_comparison.png) 
 
 ## Features
 

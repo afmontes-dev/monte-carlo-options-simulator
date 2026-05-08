@@ -3,6 +3,5 @@ __pycache__/
 *.pyc
 *.pyo
 .env
-results/*.png
 .ipynb_checkpoints/
 notebooks/.ipynb_checkpoints/
